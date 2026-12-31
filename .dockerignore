@@ -1,0 +1,14 @@
+**/.env
+**/.venv
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+.runlogs
+.git
+frontend
+tests
+ml
+*.sqlite
+*.sqlite3
+*.db
+*.dump

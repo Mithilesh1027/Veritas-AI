@@ -1,0 +1,2 @@
+# Optional higher-quality main-content extraction for fetched HTML article pages.
+trafilatura>=2.3.1,<3

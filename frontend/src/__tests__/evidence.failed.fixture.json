@@ -1,0 +1,102 @@
+{
+ "claim_id": "e2f5adfe921b460b99d8b4e2007a8a01",
+ "claim_text": "The government will provide free electricity to every household from January 2027.",
+ "run_count": 2,
+ "retrieval": {
+  "retrieval_id": "ab97e15ae3ec495aa8b351ce48c950cd",
+  "claim_id": "e2f5adfe921b460b99d8b4e2007a8a01",
+  "claim_text": "The government will provide free electricity to every household from January 2027.",
+  "status": "FAILED",
+  "data_mode": "LIVE",
+  "search_provider": "brave",
+  "factcheck_provider": "none",
+  "queries": [
+   {
+    "id": "q1",
+    "text": "The government will provide free electricity to every household from January 2027.",
+    "mode": "SUPPORT",
+    "method": "claim",
+    "purpose": "Search for the claim in its own words",
+    "domain": null,
+    "status": "ERROR",
+    "result_count": 0,
+    "error_kind": "UNAVAILABLE",
+    "error_message": "The search provider could not be reached."
+   },
+   {
+    "id": "q2",
+    "text": "Government free electricity January 2027 provide every household",
+    "mode": "SUPPORT",
+    "method": "news",
+    "purpose": "Search recent news using the claim's key terms",
+    "domain": null,
+    "status": "ERROR",
+    "result_count": 0,
+    "error_kind": "UNAVAILABLE",
+    "error_message": "The search provider could not be reached."
+   },
+   {
+    "id": "q3",
+    "text": "Government free electricity January 2027 provide every household false",
+    "mode": "SKEPTIC",
+    "method": "news",
+    "purpose": "Look for reports calling the claim false",
+    "domain": null,
+    "status": "ERROR",
+    "result_count": 0,
+    "error_kind": "UNAVAILABLE",
+    "error_message": "The search provider could not be reached."
+   },
+   {
+    "id": "q4",
+    "text": "Government free electricity January 2027 provide every household fact check",
+    "mode": "SKEPTIC",
+    "method": "claim",
+    "purpose": "Look for fact-check articles about the claim",
+    "domain": null,
+    "status": "ERROR",
+    "result_count": 0,
+    "error_kind": "UNAVAILABLE",
+    "error_message": "The search provider could not be reached."
+   },
+   {
+    "id": "q5",
+    "text": "Government free electricity January 2027 provide every household denied clarification",
+    "mode": "SKEPTIC",
+    "method": "news",
+    "purpose": "Look for denials, corrections or clarifications",
+    "domain": null,
+    "status": "ERROR",
+    "result_count": 0,
+    "error_kind": "UNAVAILABLE",
+    "error_message": "The search provider could not be reached."
+   }
+  ],
+  "factcheck": {
+   "status": "NOT_CONFIGURED",
+   "result_count": 0,
+   "error_kind": "NOT_CONFIGURED",
+   "message": "Fact-check search was unavailable: No fact-check API key is configured."
+  },
+  "notices": [
+   "Live evidence retrieval is currently unavailable.",
+   "Fact-check search was unavailable: No fact-check API key is configured."
+  ],
+  "counts": {
+   "total": 0,
+   "unique": 0,
+   "possible_duplicates": 0,
+   "fact_checks": 0,
+   "with_date": 0
+  },
+  "evidence": [],
+  "claim_assessment": {
+   "verdict": "NOT_ENOUGH_EVIDENCE",
+   "explanation": "No retrieved source clearly establishes support or contradiction from its available snippet or fact-check rating. This is an automated, snippet-level assessment; open and review the linked sources before drawing a conclusion.",
+   "counts": {"supporting": 0, "contradicting": 0, "inconclusive": 0},
+   "evidence_links": []
+  },
+  "duration_ms": 0,
+  "created_at": "2026-10-07T04:33:47.495553Z"
+ }
+}

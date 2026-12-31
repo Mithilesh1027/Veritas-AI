@@ -1,0 +1,29 @@
+# Environment secrets and local configuration
+.env
+**/.env
+!**/.env.example
+**/.env.*
+!**/.env.example
+
+# Installed dependencies and generated output
+**/node_modules/
+**/.venv/
+.venv-training/
+**/__pycache__/
+.pytest_cache/
+**/.pytest_cache/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+.runlogs/
+
+# Local databases, backups, logs, and generated project documents
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.log
+output/
+tmp/
+
+# Locally trained/downloaded model weights (regenerate with ml/train_fever_nli.py)
+ml/models/

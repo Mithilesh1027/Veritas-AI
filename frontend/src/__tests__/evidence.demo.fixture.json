@@ -1,0 +1,289 @@
+{
+ "claim_id": "e2f5adfe921b460b99d8b4e2007a8a01",
+ "claim_text": "The government will provide free electricity to every household from January 2027.",
+ "run_count": 1,
+ "retrieval": {
+  "retrieval_id": "c9aa8ffe5c364465a955480c950fdf88",
+  "claim_id": "e2f5adfe921b460b99d8b4e2007a8a01",
+  "claim_text": "The government will provide free electricity to every household from January 2027.",
+  "status": "COMPLETED",
+  "data_mode": "DEMO",
+  "search_provider": "mock-demo",
+  "factcheck_provider": "mock-demo-factcheck",
+  "queries": [
+   {
+    "id": "q1",
+    "text": "The government will provide free electricity to every household from January 2027.",
+    "mode": "SUPPORT",
+    "method": "claim",
+    "purpose": "Search for the claim in its own words",
+    "domain": null,
+    "status": "OK",
+    "result_count": 3,
+    "error_kind": null,
+    "error_message": null
+   },
+   {
+    "id": "q2",
+    "text": "Government free electricity January 2027 provide every household",
+    "mode": "SUPPORT",
+    "method": "news",
+    "purpose": "Search recent news using the claim's key terms",
+    "domain": null,
+    "status": "OK",
+    "result_count": 3,
+    "error_kind": null,
+    "error_message": null
+   },
+   {
+    "id": "q3",
+    "text": "Government free electricity January 2027 provide every household false",
+    "mode": "SKEPTIC",
+    "method": "news",
+    "purpose": "Look for reports calling the claim false",
+    "domain": null,
+    "status": "OK",
+    "result_count": 3,
+    "error_kind": null,
+    "error_message": null
+   },
+   {
+    "id": "q4",
+    "text": "Government free electricity January 2027 provide every household fact check",
+    "mode": "SKEPTIC",
+    "method": "claim",
+    "purpose": "Look for fact-check articles about the claim",
+    "domain": null,
+    "status": "OK",
+    "result_count": 3,
+    "error_kind": null,
+    "error_message": null
+   },
+   {
+    "id": "q5",
+    "text": "Government free electricity January 2027 provide every household denied clarification",
+    "mode": "SKEPTIC",
+    "method": "news",
+    "purpose": "Look for denials, corrections or clarifications",
+    "domain": null,
+    "status": "OK",
+    "result_count": 3,
+    "error_kind": null,
+    "error_message": null
+   }
+  ],
+  "factcheck": {
+   "status": "OK",
+   "result_count": 1,
+   "error_kind": null,
+   "message": null
+  },
+  "notices": [
+   "DEMO DATA \u2013 NOT LIVE EVIDENCE"
+  ],
+  "counts": {
+   "total": 4,
+   "unique": 3,
+   "possible_duplicates": 1,
+   "fact_checks": 1,
+   "with_date": 4
+  },
+  "evidence": [
+   {
+    "evidence_id": "003600ae950340efaf1b842ff65f819d",
+    "kind": "NEWS",
+    "provider": "mock-demo",
+    "is_demo": true,
+    "title": "[DEMO] Government announces free electricity scheme for households from January 2027",
+    "url": null,
+    "domain": "demo-daily.example",
+    "publisher": "Demo Daily (fictional outlet)",
+    "snippet": "[DEMO, fictional] The government announced a scheme to provide free electricity to every household from January 2027, according to a statement.",
+    "published_at": "2026-09-20T08:00:00Z",
+    "date_precision": "DATETIME",
+    "date_source": "PROVIDER",
+    "domain_category": "UNKNOWN",
+    "source_type": "SECONDARY",
+    "source_type_basis": "returned by a news search",
+    "relationship": "INCONCLUSIVE",
+    "assessment_explanation": "Fictional demo material is not evidence about a real claim.",
+    "relevance": null,
+    "retrieved_via": [
+     {
+      "query_id": "q1",
+      "mode": "SUPPORT"
+     },
+     {
+      "query_id": "q2",
+      "mode": "SUPPORT"
+     },
+     {
+      "query_id": "q3",
+      "mode": "SKEPTIC"
+     },
+     {
+      "query_id": "q4",
+      "mode": "SKEPTIC"
+     },
+     {
+      "query_id": "q5",
+      "mode": "SKEPTIC"
+     }
+    ],
+    "duplicate_status": "UNIQUE",
+    "duplicate_of": null,
+    "duplicate_similarity": null,
+    "duplicate_reason": null,
+    "factcheck": null,
+    "retrieved_at": "2026-10-07T04:33:47.474396Z"
+   },
+   {
+    "evidence_id": "601394d1c0274bf4ad9a019c2f3ab96f",
+    "kind": "NEWS",
+    "provider": "mock-demo",
+    "is_demo": true,
+    "title": "[DEMO] Free electricity for households from January 2027, government says",
+    "url": null,
+    "domain": "sample-gazette.example",
+    "publisher": "Sample Gazette (fictional outlet)",
+    "snippet": "[DEMO, fictional] The government announced a scheme to provide free electricity to every household from January 2027, according to a statement.",
+    "published_at": "2026-09-20T10:25:00Z",
+    "date_precision": "DATETIME",
+    "date_source": "PROVIDER",
+    "domain_category": "UNKNOWN",
+    "source_type": "SECONDARY",
+    "source_type_basis": "returned by a news search",
+    "relationship": "INCONCLUSIVE",
+    "assessment_explanation": "Fictional demo material is not evidence about a real claim.",
+    "relevance": null,
+    "retrieved_via": [
+     {
+      "query_id": "q1",
+      "mode": "SUPPORT"
+     },
+     {
+      "query_id": "q2",
+      "mode": "SUPPORT"
+     },
+     {
+      "query_id": "q3",
+      "mode": "SKEPTIC"
+     },
+     {
+      "query_id": "q4",
+      "mode": "SKEPTIC"
+     },
+     {
+      "query_id": "q5",
+      "mode": "SKEPTIC"
+     }
+    ],
+    "duplicate_status": "POSSIBLE_DUPLICATE",
+    "duplicate_of": "003600ae950340efaf1b842ff65f819d",
+    "duplicate_similarity": 1.0,
+    "duplicate_reason": "SNIPPET_SIMILARITY",
+    "factcheck": null,
+    "retrieved_at": "2026-10-07T04:33:47.475513Z"
+   },
+   {
+    "evidence_id": "2b78d82b978544dfa5b452bdafb213ea",
+    "kind": "NEWS",
+    "provider": "mock-demo",
+    "is_demo": true,
+    "title": "[DEMO] Power ministry denies free electricity for every household",
+    "url": null,
+    "domain": "demo-business.example",
+    "publisher": "Demo Business Review (fictional outlet)",
+    "snippet": "[DEMO, fictional] A ministry spokesperson denied reports that the government will provide free electricity to every household from January 2027.",
+    "published_at": "2026-09-24T09:00:00Z",
+    "date_precision": "DATETIME",
+    "date_source": "PROVIDER",
+    "domain_category": "UNKNOWN",
+    "source_type": "SECONDARY",
+    "source_type_basis": "returned by a news search",
+    "relationship": "INCONCLUSIVE",
+    "assessment_explanation": "Fictional demo material is not evidence about a real claim.",
+    "relevance": null,
+    "retrieved_via": [
+     {
+      "query_id": "q1",
+      "mode": "SUPPORT"
+     },
+     {
+      "query_id": "q2",
+      "mode": "SUPPORT"
+     },
+     {
+      "query_id": "q3",
+      "mode": "SKEPTIC"
+     },
+     {
+      "query_id": "q4",
+      "mode": "SKEPTIC"
+     },
+     {
+      "query_id": "q5",
+      "mode": "SKEPTIC"
+     }
+    ],
+    "duplicate_status": "UNIQUE",
+    "duplicate_of": null,
+    "duplicate_similarity": null,
+    "duplicate_reason": null,
+    "factcheck": null,
+    "retrieved_at": "2026-10-07T04:33:47.476485Z"
+   },
+   {
+    "evidence_id": "67d997cd9b68460a8f9f02ec52c23033",
+    "kind": "FACT_CHECK",
+    "provider": "mock-demo-factcheck",
+    "is_demo": true,
+    "title": "Government will provide free electricity to every household from January 2027",
+    "url": null,
+    "domain": "demo-factcheck.example",
+    "publisher": "Demo FactCheck (fictional)",
+    "snippet": "Claim reviewed: Government will provide free electricity to every household from January 2027",
+    "published_at": "2026-09-26T00:00:00Z",
+    "date_precision": "DAY",
+    "date_source": "PROVIDER",
+    "domain_category": "FACT_CHECKER",
+    "source_type": "SECONDARY",
+    "source_type_basis": "fact-check publication",
+    "relationship": "INCONCLUSIVE",
+    "assessment_explanation": "Fictional demo material is not evidence about a real claim.",
+    "relevance": null,
+    "retrieved_via": [
+     {
+      "query_id": "fc",
+      "mode": "FACT_CHECK"
+     }
+    ],
+    "duplicate_status": "UNIQUE",
+    "duplicate_of": null,
+    "duplicate_similarity": null,
+    "duplicate_reason": null,
+    "factcheck": {
+     "claim_reviewed": "Government will provide free electricity to every household from January 2027",
+     "claimant": "Social media posts (fictional)",
+     "rating": "Demo rating: Misleading",
+     "language": null
+    },
+    "retrieved_at": "2026-10-07T04:33:47.477268Z"
+   }
+  ],
+  "claim_assessment": {
+   "verdict": "NOT_ENOUGH_EVIDENCE",
+   "explanation": "No retrieved source clearly establishes support or contradiction from its available snippet or fact-check rating. Fictional demo sources were excluded from these counts. This is an automated, snippet-level assessment; open and review the linked sources before drawing a conclusion.",
+   "counts": {"supporting": 0, "contradicting": 0, "inconclusive": 0},
+   "evidence_links": [
+    {"evidence_id": "003600ae950340efaf1b842ff65f819d", "title": "[DEMO] Government announces free electricity scheme for households from January 2027", "url": null, "relationship": "INCONCLUSIVE"},
+    {"evidence_id": "601394d1c0274bf4ad9a019c2f3ab96f", "title": "[DEMO] Free electricity for households from January 2027, government says", "url": null, "relationship": "INCONCLUSIVE"},
+    {"evidence_id": "2b78d82b978544dfa5b452bdafb213ea", "title": "[DEMO] Power ministry denies free electricity for every household", "url": null, "relationship": "INCONCLUSIVE"},
+    {"evidence_id": "67d997cd9b68460a8f9f02ec52c23033", "title": "Government will provide free electricity to every household from January 2027", "url": null, "relationship": "INCONCLUSIVE"}
+   ]
+  },
+  "duration_ms": 2,
+  "created_at": "2026-10-07T04:33:47.470659Z"
+ }
+}
+

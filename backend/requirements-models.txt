@@ -1,0 +1,4 @@
+# Optional CPU inference support for locally supplied classification/NLI models.
+# Install only when using ML_MODEL_PATH or NLI_MODEL_PATH.
+torch>=2.2,<3
+transformers>=4.46,<5
