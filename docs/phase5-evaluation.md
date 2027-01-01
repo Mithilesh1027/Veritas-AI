@@ -36,7 +36,7 @@ The tests instantiate in-memory analysis components directly. They do not reset,
 - The active similarity fallback is TF-IDF cosine, not semantic embeddings; paraphrases may be missed.
 - Live evidence starts with provider titles/snippets and available structured fact-check fields. An analyst can explicitly fetch and cache a selected public article; access restrictions, paywalls, and unsupported page layouts can prevent full-text extraction.
 - Source-independence grouping cannot detect unrelated-looking reports that paraphrase the same uncited upstream source.
-- The synthetic benchmark is intentionally small and does not test representative live-world accuracy. The optional fact-check lookup is unavailable unless configured.
+- The synthetic benchmark is intentionally small and does not test representative live-world accuracy. Tavily fact-check discovery supplies no structured ratings. Google Fact Check Tools can provide ratings when configured.
 
 ## Final demo check
 

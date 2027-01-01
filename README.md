@@ -1,4 +1,45 @@
-# VERITAS AI
+# Veritas AI
+
+Veritas AI is a final year project for reviewing news claims against retrieved evidence. It extracts claims, shows source assessments and explains supported, refuted, conflicting and inconclusive outcomes.
+
+## Quick start
+
+Install Docker Desktop and Node.js with npm. From the repository root in PowerShell, create the backend configuration and start the services.
+
+```powershell
+if (!(Test-Path backend/.env)) { Copy-Item .env.example backend/.env }
+docker compose up --build -d
+cd frontend
+npm ci
+npm run dev
+```
+
+Open [Veritas AI](http://localhost:5173). The API runs at [port 8000](http://127.0.0.1:8000/docs). The default configuration uses fictional demo evidence and requires no API keys. If `backend/.env` already exists, keep it and skip the copy command.
+
+For live search, set `DEMO_MODE=false` and `SEARCH_API_KEY` in `backend/.env`, then restart the backend with `docker compose up -d --force-recreate backend` from the repository root. The search provider is Tavily. Optional Google Fact Check Tools and local model settings are described below.
+
+## Project features
+
+- Extract checkable claims from text, public article URLs and images with OCR.
+- Retrieve web sources and discover published fact checks.
+- Inspect source excerpts, stance assessments, evidence graphs and timelines.
+- Review source groups, save analyst decisions and monitor selected claims.
+
+## How it works
+
+```text
+Input → Claim extraction → Source retrieval → Evidence assessment → Review report
+```
+
+The frontend uses React and TypeScript. The API uses FastAPI and SQLAlchemy with PostgreSQL. Docker Compose runs the API and database. See [architecture](docs/architecture.md) and [evaluation limits](docs/phase5-evaluation.md).
+
+## Limitations
+
+Veritas AI is a research prototype. Assessments depend on source relevance, availability and the configured models. Inconclusive results require further review. The synthetic checks and optional FEVER benchmark do not establish accuracy on current news.
+
+## Release materials
+
+See the [demo guide](docs/demo-guide.md) for a walkthrough and [release notes](docs/release-notes.md) for the public summary.
 
 Evidence-based claim review prototype. It extracts claims, retrieves sources, and gives a cautious source-based assessment. It does not prove that a claim is true or false.
 
@@ -56,7 +97,7 @@ To run the backend with Tesseract bundled in a Linux container, copy `.env.examp
 docker compose up --build -d
 ```
 
-This starts PostgreSQL and the backend on `127.0.0.1:8001`, applies database migrations at backend startup, and includes the English Tesseract engine plus the optional article extractor. Start the frontend separately with `cd frontend; npm run dev`, then open <http://localhost:5173>. To view backend startup and migration logs, run `docker compose logs -f backend`.
+This starts PostgreSQL and the backend on `127.0.0.1:8000`, applies database migrations at backend startup, and includes the English Tesseract engine plus the optional article extractor. Start the frontend separately with `cd frontend; npm run dev`, then open <http://localhost:5173>. To view backend startup and migration logs, run `docker compose logs -f backend`.
 
 For improved main-content extraction from fetched HTML pages, optionally install `backend/requirements-article.txt`. The extractor compares the article container and Schema.org `Article` JSON-LD for BBC, Reuters, AP, The Guardian, and The New York Times, then falls back to Trafilatura and the built-in safe HTML extractor. Publisher templates may change; the general extraction paths provide fallbacks.
 
